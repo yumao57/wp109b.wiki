@@ -9,4 +9,4 @@
 學校科系 | [金門大學資訊工程系](https://www.nqu.edu.tw/educsie/index.php)
 課程內容 | https://gitlab.com/ccc109/w
 筆記 | [我的筆記](_Mynote/)
-功課 | [我的作業](myhomework)
+功課 | [我的作業](_myhomework)
