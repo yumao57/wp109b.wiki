@@ -24,10 +24,4 @@ The parentheses may include parameter names separated by commas:
 (parameter1, parameter2, ...)
 
 The code to be executed, by the function, is placed inside curly brackets: {}
-
-Function parameters are listed inside the parentheses () in the function definition.
-
-Function arguments are the values received by the function when it is invoked.
-
-Inside the function, the arguments (the parameters) behave as local variables.
 ```
