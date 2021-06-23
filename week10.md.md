@@ -1,5 +1,5 @@
 # JavaScript Arithmetic
-## JavaScript Arithmetic Operators
+## Arithmetic Operators
 Arithmetic operators perform arithmetic on numbers (literals or variables).
 
 Operator | Description
@@ -14,7 +14,7 @@ Operator | Description
 | -- | Decrement
 
 # JavaScript Functions
-## JavaScript Function Syntax
+## Function Syntax
 ```
 A JavaScript function is defined with the function keyword, followed by a name, followed by parentheses ().
 
@@ -25,7 +25,7 @@ The parentheses may include parameter names separated by commas:
 
 The code to be executed, by the function, is placed inside curly brackets: {}
 ```
-## Function Invocation
+## Invocation
 The code inside the function will execute when "something" invokes (calls) the function:
 
 * When an event occurs (when a user clicks a button)
