@@ -1,4 +1,4 @@
-# JavaScript Syntax
+# [JavaScript Syntax](https://www.w3schools.com/js/js_syntax.asp)
 ## Values
 The JavaScript syntax defines two types of values:
 
@@ -21,7 +21,7 @@ An expression is a combination of values, variables, and operators, which comput
 
 The computation is called an evaluation.
 
-# JavaScript Comments
+# [JavaScript Comments](https://www.w3schools.com/js/js_comments.asp)
 ## Single Line Comments
 Single line comments start with `//`.
 
