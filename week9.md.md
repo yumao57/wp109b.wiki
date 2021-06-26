@@ -1,4 +1,4 @@
-# JavaScript Const
+# [JavaScript Const](https://www.w3schools.com/js/js_const.asp)
 ## When to use JavaScript const?
 As a general rule, always declare a variables with const unless you know that the value will change.
 
