@@ -1,4 +1,4 @@
-# DOM
+# [DOM](https://www.w3schools.com/js/js_htmldom.asp)
 The DOM defines a standard for accessing and manipulating documents:
 
 * "The W3C Document Object Model (DOM) is a platform and language-neutral interface that allows programs and scripts to dynamically access and update the content, structure, and style of a document.
