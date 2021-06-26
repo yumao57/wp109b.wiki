@@ -1,4 +1,4 @@
-# JavaScript Arithmetic
+# [JavaScript Arithmetic](https://www.w3schools.com/js/js_arithmetic.asp)
 ## Arithmetic Operators
 Arithmetic operators perform arithmetic on numbers (literals or variables).
 
@@ -13,7 +13,7 @@ Operator | Description
 | ++ | Increment
 | -- | Decrement
 
-# JavaScript Functions
+# [JavaScript Functions](https://www.w3schools.com/js/js_functions.asp)
 ## Function Syntax
 ```
 A JavaScript function is defined with the function keyword, followed by a name, followed by parentheses ().
