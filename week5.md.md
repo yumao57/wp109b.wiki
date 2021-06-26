@@ -1,5 +1,5 @@
 # JavaScript 
-## Introduction
+## [Introduction](https://www.w3schools.com/js/js_intro.asp)
 ```
 JavaScript can change 
  HTML Content
@@ -8,7 +8,7 @@ JavaScript can change
 JavaScript can hide HTML Elements
 JavaScript can show HTML Elements
 ```
-## Where To
+## [Where To](https://www.w3schools.com/js/js_whereto.asp)
 ```
 In HTML, JavaScript code is inserted between <script> and </script> tags.
 
@@ -17,14 +17,14 @@ For example, a function can be called when an event occurs, like when the user c
 
 Scripts can be placed in the <body>, or in the <head> section of an HTML page, or in both.
 ```
-## Output
+## [Output](https://www.w3schools.com/js/js_output.asp)
 JavaScript can "display" data in different ways:
 
 * Writing into an HTML element, using ```innerHTML```.
 * Writing into the HTML output using ```document.write()```.
 * Writing into an alert box, using ```window.alert()```.
 * Writing into the browser console, using ```console.log()```.
-## Statement
+## [Statement](https://www.w3schools.com/js/js_statements.asp)
 Keyword      |	Description
 -------------|--------------
 break	     |Terminates a switch or a loop
